@@ -11,9 +11,9 @@ FYI: As mentioned at the gbeginning, Ethernet defines rules at the physical comm
 
 ##IP
 
-siehe hier: **[IP - Elektronik Kompendium](http://www.elektronik-kompendium.de/sites/net/0811271.htm)**
+see here: **[IP - Elektronik Kompendium](http://www.elektronik-kompendium.de/sites/net/0811271.htm)**
 ##TCP
-siehe hier: **[TCP  Elektronik Kompendium](http://www.elektronik-kompendium.de/sites/net/0812271.htm)**
+see here: **[TCP - Elektronik Kompendium](http://www.elektronik-kompendium.de/sites/net/0812271.htm)**
 
 ## Data frame
 
