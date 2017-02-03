@@ -13,9 +13,11 @@ FYI: As mentioned at the gbeginning, Ethernet defines rules at the physical comm
 
 siehe hier: **[IP - Elektronik Kompendium](http://www.elektronik-kompendium.de/sites/net/0811271.htm)**
 ##TCP
+**[TCP  Elektronik Kompendium](http://www.elektronik-kompendium.de/sites/net/0812271.htm)**
 
+## Ethernet-IP-TCP data frame
 
-Aufbau einer Ethernet TCP IP nachricht (Vereinfacht und nicht ganz vollständig):
+Aufbau of a Ethernet / IP / TCP message (simplified and not complete):
 ![](https://github.com/myhamidi/Pictures/blob/master/Eth-IP-TCP.png)
 
 
