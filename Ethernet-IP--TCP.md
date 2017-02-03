@@ -15,13 +15,13 @@ siehe hier: **[IP - Elektronik Kompendium](http://www.elektronik-kompendium.de/s
 ##TCP
 **[TCP  Elektronik Kompendium](http://www.elektronik-kompendium.de/sites/net/0812271.htm)**
 
-## Ethernet-IP-TCP data frame
+## Data frame
 
 Aufbau of a Ethernet / IP / TCP message (simplified and not complete):
 ![](https://github.com/myhamidi/Pictures/blob/master/Eth-IP-TCP.png)
 
 
-Snapshot einer Nachricht aufgenommen mit WireShark:
+Snapshot of a Ethernet / IP / TCP message (with) WireShark:
 ![](https://github.com/myhamidi/Pictures/blob/master/WireShark%20Protocol%20Snapshot.png)
 
 PS: The information given here are simplified and not complete to get the basic understanding how the protocols work
