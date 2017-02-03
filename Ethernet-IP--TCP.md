@@ -5,9 +5,9 @@
 
 A MAC address is 6 bytes long to provide enough address combinations for (hopefully) all devices in the world. To ensure that there are not two devices existing with the same MAC address, the first three bytes are assinged to the device producer and the prodution company ensures for its produced devices unique MAC addresses with the other three bytes.   
 
-Every ethernet message broadcasted to the network starts with a destination MAC address (to which participant in the network the message shall go) followed by the address where the message is from (which is the device that is sending the message at this moment). Then comes the actual data followed by a CRC at the end. We can now use this and put some informatino inside the Ethernet data frame to communicate. In practice also additional higher level protocols are defined (e.g. for the Internet) which are placed within the data frame, e. g. IP and TCP.    
+Every ethernet message broadcasted to the network starts with a destination MAC address (to which participant in the network the message shall go) followed by the address where the message is from (which is the device that is sending the message at this moment). Then comes the actual data followed by a CRC at the end. We can now use this and put some informatino inside the Ethernet data frame to communicate. The Ethernet data frame can also be filled by higher level protocols as IP and TCP.  
 
-FYI: As mentioned at the gbeginning, Ethernet defines rules at the physical communication layer, i. e. for the HW, Cables, etc which can be used for Ethernet.
+FYI: As mentioned at the beginning, Ethernet defines rules at the physical communication layer, i. e. for the HW, Cables, etc which can be used for Ethernet.
 
 ##IP
 
