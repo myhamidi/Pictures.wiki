@@ -1,4 +1,4 @@
 # Basics
 
-![](Pictures/Eth-IP-TCP.png)
+![](https://github.com/myhamidi/Pictures/blob/master/Eth-IP-TCP.png)
 
